@@ -1,8 +1,8 @@
-import React from "react";
-import "./Header.sass";
+import React from 'react';
+import './Header.sass';
 
-import Logo from "../Logo";
-import SignInBtn from "../SignInBtn";
+import Logo from '../Logo';
+import SignInBtn from '../SignInBtn';
 
 const Header = () => (
   <header className="header">

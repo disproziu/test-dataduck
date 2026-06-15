@@ -2,7 +2,7 @@ export default class EmailsStoreService {
   data = [
     {
       id: 1,
-      email: "admin@admin.com",
+      email: 'admin@admin.com',
     },
   ];
 

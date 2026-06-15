@@ -1,6 +1,6 @@
-import React from "react";
-import LoginForm from "../LoginForm";
-import "./LoginBlock.sass";
+import React from 'react';
+import LoginForm from '../LoginForm';
+import './LoginBlock.sass';
 
 const LoginBlock = () => {
   return (

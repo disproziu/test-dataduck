@@ -1,5 +1,5 @@
-import React from "react";
-import {EmailsStoreServiceConsumer} from "../emailsStore-service-context";
+import React from 'react';
+import { EmailsStoreServiceConsumer } from '../emailsStore-service-context';
 
 const withEmailStoreService = () => (Wrapped) => {
   return (props) => {

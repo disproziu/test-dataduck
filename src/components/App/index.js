@@ -1,7 +1,7 @@
-import React from "react";
-import Header from "../Header";
-import LoginBlock from "../LoginBlock";
-import ImageBlock from "../ImageBlock";
+import React from 'react';
+import Header from '../Header';
+import LoginBlock from '../LoginBlock';
+import ImageBlock from '../ImageBlock';
 
 const App = () => {
   return (

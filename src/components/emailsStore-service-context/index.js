@@ -1,5 +1,8 @@
-import React from "react";
+import React from 'react';
 
-const {Provider: EmailsStoreServiceProvider, Consumer: EmailsStoreServiceConsumer} = React.createContext();
+const {
+  Provider: EmailsStoreServiceProvider,
+  Consumer: EmailsStoreServiceConsumer,
+} = React.createContext();
 
-export {EmailsStoreServiceProvider, EmailsStoreServiceConsumer};
+export { EmailsStoreServiceProvider, EmailsStoreServiceConsumer };
