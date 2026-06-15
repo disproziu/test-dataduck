@@ -250,6 +250,8 @@ const mapDispatchToProps = (dispatch, {emailStoreService}) => {
   );
 };
 
+export { LoginForm };
+
 export default compose(
   withEmailStoreService(),
   connect(

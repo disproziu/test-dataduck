@@ -20,13 +20,14 @@ const updateEmailList = (state = initialState, action) => {
         error: null,
       };
 
-    case "ADD_EMAIL":
-      const {id, email, currency, password} = action.payload;
-      const newEmail = {id, email, currency, password};
+    case "ADD_EMAIL": {
+      const { id, email, currency, password } = action.payload;
+      const newEmail = { id, email, currency, password };
       return {
-        ...state.emailList,
-        emails: [...state.emailList.emails, newEmail],
+        ...state,
+        emails: [...state.emails, newEmail],
       };
+    }
 
     case "FETCH_EMAILS_FAILURE":
       return {

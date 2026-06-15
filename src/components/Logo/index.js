@@ -3,7 +3,7 @@ import "./Logo.sass";
 
 const Logo = () => (
   <a href="/">
-    <span className="logo" />
+    <span className="logo" /> ss
   </a>
 );
 

@@ -6,8 +6,8 @@ import SignInBtn from "../SignInBtn";
 
 const Header = () => (
   <header className="header">
-    <Logo />
     <SignInBtn />
+    <Logo />
   </header>
 );
 export default Header;
