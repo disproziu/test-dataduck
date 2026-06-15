@@ -1,0 +1,7 @@
+{
+  "rules": {
+    "linebreak-style": "off",
+    "quotes": ["warn", "single"],
+    "max-len": ["warn", { "code": 120 }]
+  }
+}
