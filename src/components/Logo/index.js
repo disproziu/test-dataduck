@@ -1,5 +1,5 @@
-import React from "react";
-import "./Logo.sass";
+import React from 'react';
+import './Logo.sass';
 
 const Logo = () => (
   <a href="/">

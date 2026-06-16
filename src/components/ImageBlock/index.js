@@ -1,7 +1,7 @@
-import React from "react";
-import macbook from "./macbook.png";
-import iphone from "./iphone.png";
-import "./ImageBlock.sass";
+import React from 'react';
+import macbook from './macbook.png';
+import iphone from './iphone.png';
+import './ImageBlock.sass';
 
 const ImageBock = () => (
   <section className="image-block">
